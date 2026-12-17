@@ -102553,7 +102553,7 @@ l=A.bv(A.ar(A.b([n,B.Y,A.R(""+l.r+" pontos em "+l.f+" lances.",p,p,p,p,p,p,p),B.
 n=l}else n=A.f2(q.acb(a),p,p,B.Z)
 r=A.ar(A.b([o,B.Y,s,m,B.Y,A.ce(n,1)],t.p),B.j,B.k,B.q)
 if(!q.x)return A.ce(r,1)
-return A.ce(A.f2(A.bQ(r,p,462),p,p,B.ah),1)},
+return A.ce(A.f2(A.bQ(r,p,518),p,p,B.ah),1)},
 acg(a){var s,r,q,p=this,o=null,n=p.x?B.fr:B.fq,m=a.b.length,l=a.c,k=l.length===0?o:B.b.gah(l),j=l.length===0?o:B.b.gah(l),i=p.e
 l=l.length===0
 s=l?o:new A.aEF(p)
@@ -112313,8 +112313,8 @@ B.a5x=new A.Ix(2,"center")
 B.b3=new A.z9(0,"forward")
 B.kK=new A.z9(1,"reverse")
 B.a5B=new A.Xt(null)
-B.fq=new A.Xu(48,72)
-B.fr=new A.Xu(64,96)
+B.fq=new A.Xu(50,76)
+B.fr=new A.Xu(72,104)
 B.a7w=new A.av2(0,"elevated")
 B.a5C=new A.IR(0,"checkbox")
 B.a5D=new A.IR(1,"radio")
